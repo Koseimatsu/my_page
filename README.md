@@ -1,20 +1,13 @@
-# Kosei Matsumoto — homepage
+# Kosei Matsumoto — research homepage
 
-Minimal, static homepage prepared for GitHub Pages. Open `index.html` directly or serve this directory with any static HTTP server.
-
-## Deploy with GitHub Pages
-
-1. Create a repository for this site, for example `Koseimatsu.github.io`.
-2. Push this directory to the repository's `main` branch.
-3. In repository Settings → Pages, select **Deploy from a branch**, `main`, and `/ (root)`.
-
-The site uses no build step or external JavaScript dependencies.
+Static English-language research homepage and web CV, published at https://koseimatsu.github.io/my_page/ from the `main` branch of this repository. No build step or external JavaScript dependencies.
 
 ## Media provenance
 
-- `assets/dust-evolution.webp` and `assets/agn-torus.webp`: images displayed on the previous [Google Sites homepage](https://sites.google.com/view/koseimatsumoto/home), exported for this redesign.
-- `assets/cosmic-dust-concept.webp` and `assets/radiative-transfer-concept.webp`: conceptual artwork generated for this site with OpenAI image generation. They are labeled as conceptual artwork on the page and do not depict research results.
+- `assets/megatron-nonlte.webp`: the upper-right panel extracted without changing its scientific pixels from the supplied `MEGATRON_STRONG_FEEDBACK_z8.5_halo_5058_i00_RGB_Summary_log_noSED.pdf`. It is used in the homepage hero and non-LTE research card.
+- `assets/dust-evolution.webp` and `assets/agn-torus.webp`: the research visualizations previously displayed on Kosei Matsumoto's homepage.
+- The CV page is based on the supplied `CV_Matsumoto_Hubble (1).pdf`, including the list of conference presentations. The PDF itself is not published here.
 
-The CV link points to the existing public Google Sites CV page. The supplied CV PDF is not stored in this repository.
+The teamLab site informed the image-led composition and restrained navigation; no teamLab artwork or code was copied.
 
-The user's professional details and research keywords were drawn from the previous homepage and supplied CV. The teamLab site was used as a visual reference for image-led composition and restrained navigation; no teamLab artwork or code was copied.
+The CV portrait area currently uses a typographic monogram until a verified portrait is supplied.
