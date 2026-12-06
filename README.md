@@ -11,3 +11,5 @@ Static English-language research homepage and web CV, published at https://kosei
 The teamLab site informed the image-led composition and restrained navigation; no teamLab artwork or code was copied.
 
 The CV portrait area currently uses a typographic monogram until a verified portrait is supplied.
+
+The attenuation figure uses the face-on Dynamic / WithScattering model at 0.5 and 5 Gyr from the [public photometry table](https://github.com/Koseimatsu/MW_Galaxy_Properties_2025/blob/c4496b1a1322c3ca497447e274f31dc7504deb1a/Matsumoto2025_Attenuation/Dynamic/WithScattering/MW_Attenuation_Curves_i00.dat). Markers represent four photometric bands.

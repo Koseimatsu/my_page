@@ -11,7 +11,7 @@
   <title>Kosei Matsumoto | Astrophysicist</title>
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="preload" as="image" href="assets/megatron-nonlte.webp">
-  <link rel="stylesheet" href="styles-v2.css">
+  <link rel="stylesheet" href="styles-v3.css">
   <script defer src="main.js"></script>
 </head>
 <body>
@@ -21,6 +21,7 @@
     <button class="menu-toggle" type="button" aria-label="Open menu" aria-controls="site-nav" aria-expanded="false"><span></span><span></span></button>
     <nav id="site-nav" class="site-nav" aria-label="Main navigation">
       <a href="#research">Research</a>
+      <a href="#code">Code</a>
       <a href="https://orcid.org/0000-0002-5012-6707" target="_blank" rel="noopener noreferrer">Publications</a>
       <a href="cv.html">CV</a>
       <a href="#contact">Contact</a>
@@ -33,39 +34,96 @@
       <div class="hero-shade"></div>
       <div class="hero-caption">
         <div class="hero-person"><strong>KOSEI MATSUMOTO</strong><span>FWO Junior Postdoctoral Fellow<br>Ghent University, Belgium</span></div>
-        <div class="hero-caption-line"><span>Galaxy Evolution in the Universe <small>- with numerical simulations -</small></span></div>
       </div>
     </section>
 
     <section class="identity page-width" aria-labelledby="identity-title">
-      <span class="section-label">THE QUESTION</span>
+      <span class="section-label">MY QUESTION</span>
       <h1 id="identity-title">How do <em>gas, dust, and stars</em> shape the evolution of galaxies?</h1>
     </section>
 
     <section id="research" class="research page-width" aria-labelledby="research-title">
-      <div class="section-topline"><h2 id="research-title">Research interests</h2><span>01 — 03</span></div>
-      <div class="interest-line" aria-label="Research keywords"><span>Galaxy evolution</span><span>Cosmic dust</span><span>Radiative transfer</span><span>AGN</span></div>
-
+      <div class="section-topline"><h2 id="research-title">Research interests</h2></div>
       <div class="project-grid">
-        <article class="project project-dust">
-          <div class="project-media"><img src="assets/dust-evolution.webp" alt="Violet and red visualization of a simulated galaxy from the previous Kosei Matsumoto homepage" width="1280" height="1217" loading="lazy"></div>
-          <div class="project-caption"><div><span class="project-index">01 / COSMIC DUST</span><h3>Grain size evolution</h3></div><p>ISM · Attenuation curves</p></div>
+        <article class="project">
+          <div class="project-media">
+            <img src="assets/dust-evolution.webp" alt="Face-on view of a simulated galaxy with violet spiral arms and a bright central disk" width="1280" height="1217" loading="lazy">
+          </div>
+          <div class="project-caption">
+            <span class="section-label">COSMIC DUST</span>
+            <h3>Grain size evolution</h3>
+            <p>As dust grains grow or break apart, they change which wavelengths of starlight escape a galaxy. I follow those grains in simulations to understand how galaxies acquire their colors.</p>
+          </div>
         </article>
-        <article class="project project-transfer">
-          <div class="project-media"><img src="assets/megatron-nonlte.webp" alt="Non-LTE synthetic emission from a simulated high-redshift galaxy" width="1500" height="1500" loading="lazy"></div>
-          <div class="project-caption"><div><span class="project-index">02 / SKIRT</span><h3>Non-LTE line transfer</h3></div><p>Synthetic observations</p></div>
+        <article class="project">
+          <div class="project-media">
+            <img src="assets/megatron-nonlte.webp" alt="Compact knots of emission surrounded by diffuse gas in a simulated galaxy at redshift 8.5" width="1500" height="1500" loading="lazy">
+          </div>
+          <div class="project-caption">
+            <span class="section-label">RADIATIVE TRANSFER</span>
+            <h3>Non-LTE line transfer</h3>
+            <p>Which gas lights up a distant galaxy? I use SKIRT to predict emission lines from MEGATRON simulations and trace them back to the gas that produced them.</p>
+          </div>
         </article>
-        <article class="project project-agn">
-          <div class="project-media"><img src="assets/agn-torus.webp" alt="Orange and red visualization of gas around an active galactic nucleus from the previous Kosei Matsumoto homepage" width="330" height="330" loading="lazy"></div>
-          <div class="project-caption"><div><span class="project-index">03 / ACTIVE GALACTIC NUCLEI</span><h3>Molecular tori</h3></div><p>CO · Multi-wavelength</p></div>
+        <article class="project">
+          <div class="project-media">
+            <img src="assets/agn-torus.webp" alt="Simulated distribution of gas around an active galactic nucleus" width="330" height="330" loading="lazy">
+          </div>
+          <div class="project-caption">
+            <span class="section-label">ACTIVE GALACTIC NUCLEI</span>
+            <h3>Molecular tori</h3>
+            <p>Warm molecular gas can hide the region around a growing black hole. I model how carbon monoxide absorbs infrared light to infer the gas temperature and motion.</p>
+          </div>
         </article>
+      </div>
+    </section>
+
+    <section id="code" class="page-width resource-section" aria-labelledby="code-title">
+      <div class="section-topline">
+        <h2 id="code-title">Code development</h2>
+        <a class="text-link" href="https://github.com/Koseimatsu">My GitHub profile <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="resources">
+        <article>
+          <h3>SKIRT</h3>
+          <p>I develop methods in SKIRT that calculate gas emission lines alongside the light emitted by stars and dust. This lets me predict both the line spectrum and the continuum from the same simulated galaxy.</p>
+          <a class="text-link" href="https://skirt.ugent.be/root/_home.html">SKIRT project and documentation <span aria-hidden="true">↗</span></a>
+        </article>
+        <article>
+          <h3>Galaxy attenuation data</h3>
+          <p>Explore how starlight dims in a simulated Milky Way–like galaxy at different ages and viewing angles. The repository includes attenuation curves, galaxy properties, and a Python example for reading the data.</p>
+          <a class="text-link" href="https://github.com/Koseimatsu/MW_Galaxy_Properties_2025">Explore the data on GitHub <span aria-hidden="true">↗</span></a>
+        </article>
+      </div>
+      <figure class="data-example" id="attenuation">
+        <figcaption>
+          <h3>How much ultraviolet light does dust hide?</h3>
+          <p>In a face-on view of this simulated galaxy, dust attenuates the far-ultraviolet light by 0.80 magnitudes at 0.5 Gyr and 1.42 at 5 Gyr. In visible light (V band), attenuation stays close to 0.17 magnitudes.</p>
+          <a class="text-link" href="https://github.com/Koseimatsu/MW_Galaxy_Properties_2025/blob/c4496b1a1322c3ca497447e274f31dc7504deb1a/Matsumoto2025_Attenuation/Dynamic/WithScattering/MW_Attenuation_Curves_i00.dat">View the source data <span aria-hidden="true">↗</span></a>
+        </figcaption>
+        <img src="assets/attenuation-curves.png" alt="At 5 Gyr, attenuation exceeds that at 0.5 Gyr most strongly in the far ultraviolet. The two measurements nearly coincide in the optical B and V bands." width="1320" height="825" loading="lazy">
+      </figure>
+    </section>
+
+    <section id="thesis" class="page-width resource-section" aria-labelledby="thesis-title">
+      <div class="section-topline"><h2 id="thesis-title">PhD thesis</h2></div>
+      <div class="thesis-entry">
+        <p class="thesis-meta">Ghent University<br>2025</p>
+        <div>
+          <h3><a href="https://biblio.ugent.be/publication/01K4THBTW60PVDY4Z2ZPGF81NH">Multi-wavelength modeling of dust and emission lines in galaxies and AGN <span aria-hidden="true">↗</span></a></h3>
+          <p>I use simulated spectra and images to study how dust shapes galaxy colors and what gas emission lines reveal about galactic nuclei.</p>
+        </div>
       </div>
     </section>
 
     <section class="profile page-width" aria-labelledby="profile-title">
       <span class="section-label">PROFILE</span>
-      <div><h2 id="profile-title">Kosei Matsumoto</h2><p>FWO Junior Postdoctoral Fellow at Ghent University.<br>Galaxy simulations, dust, molecular gas, and radiation.</p></div>
-      <div class="profile-links"><a href="cv.html">CV <span aria-hidden="true">↗</span></a><a href="cv.html#talks">TALKS <span aria-hidden="true">↗</span></a><a href="https://orcid.org/0000-0002-5012-6707" target="_blank" rel="noopener noreferrer">ORCID <span aria-hidden="true">↗</span></a><a href="https://skirt.ugent.be/root/_home.html" target="_blank" rel="noopener noreferrer">SKIRT <span aria-hidden="true">↗</span></a></div>
+      <div><h2 id="profile-title">Kosei Matsumoto</h2><p>FWO Junior Postdoctoral Fellow at Ghent University.</p></div>
+      <div class="profile-links">
+        <a href="cv.html">Curriculum vitae <span aria-hidden="true">→</span></a>
+        <a href="cv.html#talks">Conference presentations <span aria-hidden="true">→</span></a>
+        <a href="https://orcid.org/0000-0002-5012-6707">ORCID <span aria-hidden="true">↗</span></a>
+      </div>
     </section>
 
     <section id="contact" class="contact page-width" aria-labelledby="contact-title"><span class="section-label">CONTACT</span><h2 id="contact-title">Let's connect.</h2><a href="mailto:kosei.matsumoto@ugent.be">kosei.matsumoto@ugent.be</a></section>
